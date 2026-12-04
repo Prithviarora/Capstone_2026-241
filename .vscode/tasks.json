@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run QVault GUI",
+			"type": "shell",
+			"command": "c:\\Users\\hp\\Downloads\\qvault_final\\qvault\\.venv\\Scripts\\python.exe",
+			"args": [
+				"qvaut_gui.py"
+			],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
